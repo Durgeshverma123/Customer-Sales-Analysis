@@ -1,4 +1,4 @@
-# 📊 Project Dashboard
+## 📊 Project Dashboard
 
 ![Customer Sales Dashboard](charts/customer_sales_dashboard.png)
 
